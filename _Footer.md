@@ -1,0 +1,1 @@
+![MTG CZ logo](https://github.com/Military-Tactical-Graphics/milsymbol-generator/raw/master/docs/graphics/MTGCZ-logo-lowres.png)
