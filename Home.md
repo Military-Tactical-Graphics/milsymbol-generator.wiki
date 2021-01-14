@@ -8,7 +8,7 @@ The generator uses a form which prompts the user to input necessary attributes. 
 
 | Image of symbol|Json file      | Description  |
 | -------------- |:-------------:| -----:|
-||  | $1600 |
+|![Alt text](https://imgur.com/uKWLor2)|  | $1600 |
 |       |  |   $12 |
 |       |  |    $1 |
 
