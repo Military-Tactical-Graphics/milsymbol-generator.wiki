@@ -6,10 +6,13 @@ The generator uses a form which prompts the user to input necessary attributes. 
 
 ## Table of symbols
 
-| Image of symbol|Json file      | Description  |
+| Image|Json file      | Description  |
 | -------------- |:-------------:| -----:|
-|![Alt text](https://raw.githubusercontent.com/Military-Tactical-Graphics/milsymbol-generator/master/images-table/GFGPGPRS----.png)|  |  |
-|       |  |   $12 |
-|       |  |    $1 |
+|![GFGPGPRS----](https://raw.githubusercontent.com/Military-Tactical-Graphics/milsymbol-generator/master/images-table/GFGPGPRS----.png)|  |  |
+|![GFGPGPUYA---](https://raw.githubusercontent.com/Military-Tactical-Graphics/milsymbol-generator/master/images-table/GFGPGPUYA---.png)|  |  |
+|![GFGPGPWG----](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/images-table/GFGPGPWG----.png?raw=true)|  |  |
+|![GFMPBCB-----](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/images-table/GFMPBCB-----.png?raw=true)|  |  |
+|![GFTPD-------](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/images-table/GFTPD-------.png?raw=true)|  |  |
+
 
 <!--- TODO--->
