@@ -8,7 +8,7 @@ The generator uses a form which prompts the user to input necessary attributes. 
 
 | Image of symbol|Json file      | Description  |
 | -------------- |:-------------:| -----:|
-|![Alt text](https://pasteboard.co/JJBq50q.png)|  |  |
+|![Alt text](https://raw.githubusercontent.com/Military-Tactical-Graphics/milsymbol-generator/master/images-table/GFGPGPRS----.png)|  |  |
 |       |  |   $12 |
 |       |  |    $1 |
 
