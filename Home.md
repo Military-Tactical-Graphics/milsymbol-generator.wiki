@@ -8,11 +8,11 @@ The generator uses a form which prompts the user to input necessary attributes. 
 
 | Image|Json file      | Description  |
 | -------------- |:-------------:| -----:|
-|![GFGPGPRS----](https://raw.githubusercontent.com/Military-Tactical-Graphics/milsymbol-generator/master/images-table/GFGPGPRS----.png)|  |  |
-|![GFGPGPUYA---](https://raw.githubusercontent.com/Military-Tactical-Graphics/milsymbol-generator/master/images-table/GFGPGPUYA---.png)|  |  |
-|![GFGPGPWG----](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/images-table/GFGPGPWG----.png?raw=true)|  |  |
-|![GFMPBCB-----](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/images-table/GFMPBCB-----.png?raw=true)|  |  |
-|![GFTPD-------](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/images-table/GFTPD-------.png?raw=true )|  |  |
+|![GFGPGPRS----](https://raw.githubusercontent.com/Military-Tactical-Graphics/milsymbol-generator/master/Examples_stage1/GFGPGPRS----.png)|[](https://www.google.com)  |  |
+|![GFGPGPUYA---](https://raw.githubusercontent.com/Military-Tactical-Graphics/milsymbol-generator/master/Examples_stage1/GFGPGPUYA---.png)|  |  |
+|![GFGPGPWG----](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/Examples_stage1/GFGPGPWG----.png?raw=true)|  |  |
+|![GFMPBCB-----](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/Examples_stage1/GFMPBCB-----.png?raw=true)|  |  |
+|![GFTPD-------](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/Examples_stage1/GFTPD-------.png?raw=true )|  |  |
 
 
 <!--- TODO--->
