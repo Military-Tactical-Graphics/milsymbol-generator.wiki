@@ -1,6 +1,17 @@
 # Milsymbol generator wiki
 The pages on this wiki describe the functionality and content of the Milsymbol generator as extended by the Military Tactical Graphics Czechia. Some information is valid for the original Milsymbol generator created by spatialillusions as well.
 
+**Contents**
+
+- [Milsymbol generator wiki](#milsymbol-generator-wiki)
+  * [Documentation of used standards](#documentation-of-used-standards)
+  * [Symbol generation](#symbol-generation)
+    + [Table of sample symbols](#table-of-sample-symbols)
+    + [General GeoJSON syntax](#general-geojson-syntax)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 ## Documentation of used standards
 In this project, we are using the MIL-STD-2525C standard for military symbols, specifically the Military Operation Tactical Graphics section. The relevant specification of this standard can be found on pages 329 - 761 in the following document: http://www.mapsymbs.com/ms2525c.pdf
 
