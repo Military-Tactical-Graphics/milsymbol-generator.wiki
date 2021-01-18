@@ -7,7 +7,7 @@ In this project, we are using the MIL-STD-2525C standard for military symbols, s
 ## Symbol generation
 The generator uses a form which prompts the user to input necessary attributes.  Here are some examples of GeoJSON and the corresponding symbols they generate:
 
-### Table of symbols
+### Table of sample symbols
 
 | Image|JSON file      | Description  | Parametres  |
 | -------------- |:-------------:| :-----:|:-----:|
