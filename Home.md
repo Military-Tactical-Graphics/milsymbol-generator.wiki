@@ -8,7 +8,7 @@ The pages on this wiki describe the functionality and content of the Milsymbol g
     + [Table of sample symbols](#table-of-sample-symbols)
     + [SIDC ("sidc") ID code specification](#sidc---sidc---id-code-specification)
     + [General GeoJSON syntax](#general-geojson-syntax)
-<--<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>-->
+<!-- <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small> -->
 
 ## Documentation of used standards
 In this project, we are using the MIL-STD-2525C standard for military symbols, specifically the Military Operation Tactical Graphics section. The relevant specification of this standard can be found on pages 329 - 761 in the following document: http://www.mapsymbs.com/ms2525c.pdf
