@@ -15,7 +15,7 @@ In this project, we are using the MIL-STD-2525C standard for military symbols, s
 
 ## Symbol generation
 The generator uses a form which prompts the user to input necessary attributes.  Here are some examples of GeoJSON and the corresponding symbols they generate:
-###[Table of sample symbols](https://github.com/Military-Tactical-Graphics/milsymbol-generator/wiki/Table-of-sample-symbols)
+# [Table of sample symbols](https://github.com/Military-Tactical-Graphics/milsymbol-generator/wiki/Table-of-sample-symbols)
 
 
 ### SIDC ("sidc") ID code specification
