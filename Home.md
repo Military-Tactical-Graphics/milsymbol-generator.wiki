@@ -17,10 +17,10 @@ In this project, we are using the MIL-STD-2525C standard for military symbols, s
 The generator uses a form which prompts the user to input necessary attributes.  Examples of GeoJSON and the corresponding symbols they generate can be found in [table of sample symbols](https://github.com/Military-Tactical-Graphics/milsymbol-generator/wiki/Table-of-sample-symbols)
 
 
-### SIDC ("sidc") ID code specification
+## SIDC ("sidc") ID code specification
 The SIDC codes are 12 character long identifiers of each feature in the generated diagrams. Detailed information on the codes is available in the [relevant documentation](), but the general classifications may be abstracted using the keys in the [sidc specification table.](https://github.com/Military-Tactical-Graphics/milsymbol-generator/wiki/SIDC-(%22sidc%22)-ID-code-specification-table)
 
-### General GeoJSON syntax
+## General GeoJSON syntax
 The outermost tag for all diagrams is a `FeatureCollection`, which contains individual features with properties and geometry. A Feature collection may include only one feature, as seen on this abstract example:
 ```
 {
