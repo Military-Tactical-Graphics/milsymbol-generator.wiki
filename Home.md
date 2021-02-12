@@ -10,7 +10,7 @@ The pages on this wiki describe the functionality and content of the Milsymbol g
     + [General GeoJSON syntax](#general-geojson-syntax)
 <!-- <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small> -->
 ## Project Stage progress
-This attached page shows the progress of the military symbols for stage 2 of our project. To display on this [page.](https://github.com/Military-Tactical-Graphics/milsymbol-generator/wiki/Progress-of-stage-2)
+This attached page shows the progress of the military symbols for stage 2 of our project. To display [here.](https://github.com/Military-Tactical-Graphics/milsymbol-generator/wiki/Progress-of-stage-2)
 ## Documentation of used standards
 In this project, we are using the MIL-STD-2525C standard for military symbols, specifically the Military Operation Tactical Graphics section. The relevant specification of this standard can be found on pages 329 - 761 in the following document: http://www.mapsymbs.com/ms2525c.pdf
 
