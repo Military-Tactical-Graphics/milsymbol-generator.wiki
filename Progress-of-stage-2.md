@@ -1,6 +1,10 @@
 | Symbol for Milgraphics        | Progress | Difficulty  |
 | :-------------: |:-------------:| :-----:|
-| ![Symbol]()      | To Do | Easy |
-| ![Symbol]()      | To Do | Easy |
-| ![Symbol]()      | To Do | Easy |
+| ![Coordination line]()      | To Do | Easy |
+| ![Enemy force]()      | To Do | Easy |
+| ![Flot example]()      | To Do | Easy |
+| ![Flot]()      | To Do | Easy |
+| ![Forward boundary]()      | To Do | Easy |
+| ![Lateral boundary]()      | To Do | Easy |
+| ![Line of contact]()      | To Do | Easy |
 
