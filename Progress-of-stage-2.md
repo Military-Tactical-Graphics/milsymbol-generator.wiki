@@ -1,1 +1,6 @@
-This page shows our progress of stage 2.
+| Symbol for Milgraphics        | Progress | Difficulty  |
+| :-------------: |:-------------:| :-----:|
+| ![Symbol]()      | To Do | Easy |
+| ![Symbol]()      | To Do | Easy |
+| ![Symbol]()      | To Do | Easy |
+
