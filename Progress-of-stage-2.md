@@ -1,0 +1,1 @@
+This page shows our progress of stage 2.
