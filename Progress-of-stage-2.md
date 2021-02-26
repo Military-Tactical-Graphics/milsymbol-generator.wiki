@@ -1,7 +1,7 @@
 | Symbol for Milgraphics        | Progress | Difficulty  |
 | :-------------: |:-------------:| :-----:|
 | ![Coordination line](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/coor_line.png)      | To Do | Complex |
-| ![Enemy force](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/enemy_force.png)      | To Do | Easy |
+| ![Enemy force](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/enemy_force.png)      | What is coor line?| Easy |
 | ![Flot example](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/enemy_force.png)      | To Do | Complex |
 | ![Flot](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/flot.png)      | In progress | 🌶🔥Spicy<br> 🔥🌶 |
 | ![Forward boundary](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/forward_boundary.png)      | To Do | Easy |
