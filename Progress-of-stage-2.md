@@ -2,7 +2,6 @@
 | :-------------: |:-------------:| :-----:|
 | ![Coordination line](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/coor_line.png)      | What is coor line?  | Complex |
 | ![Flot example](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/enemy_force.png)      | To Do | Complex |
-| ![Enemy force](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/flot.png)      | To do| Easy |
 | ![Flot](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/flot.png)      | In progress | 🌶🔥Spicy<br> 🔥🌶 |
 | ![Forward boundary](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/forward_boundary.png)      | To Do | Easy |
 | ![Lateral boundary](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/lateral_boundary.png)      | In progress | Easy |
