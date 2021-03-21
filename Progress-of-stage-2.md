@@ -1,6 +1,6 @@
 | Symbol for Milgraphics        | Progress | Difficulty  |
 | :-------------: |:-------------:| :-----:|
-| ![Coordination line](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/coor_line.png)      | How many annotations? | Complex |
+| ![Coordination line](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/coor_line.png)      | Done | Complex |
 | ![Flot example](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/enemy_force.png)      | To Do | Complex |
 | ![Flot](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/flot.png)      | In progress | 🌶🔥Spicy<br> 🔥🌶 |
 | ![Forward boundary](https://github.com/Military-Tactical-Graphics/milsymbol-generator/blob/master/docs/wiki/stage2/png/forward_boundary.png)      | To Do | 🌶🔥Spicy<br> 🔥🌶 |
